@@ -1,0 +1,7 @@
+name = "dtr-system"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dtr_db"
+database_id = "373c16e2-6343-40ef-b6ae-48e27f2a8294"
