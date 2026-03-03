@@ -4,4 +4,4 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "dtr_db"
-database_id = "373c16e2-6343-40ef-b6ae-48e27f2a8294"
+database_id = "a55ca40b-55d8-40a8-bff2-46b20695a722"
